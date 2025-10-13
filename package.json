@@ -1,0 +1,59 @@
+{
+  "name": "@writingmate/sora-2-mcp",
+  "version": "1.0.0",
+  "description": "Model Context Protocol (MCP) server for OpenAI Sora 2 video generation API with video merging and fade animation capabilities",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "sora-2-mcp": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build",
+    "watch": "tsc --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "sora",
+    "sora-2",
+    "openai",
+    "video-generation",
+    "ai",
+    "claude-code",
+    "anthropic",
+    "ffmpeg",
+    "video-editing"
+  ],
+  "author": "WritingMate AI <hello@writingmate.ai>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/writingmate/sora-2-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/writingmate/sora-2-mcp/issues"
+  },
+  "homepage": "https://github.com/writingmate/sora-2-mcp#readme",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "openai": "^4.77.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
