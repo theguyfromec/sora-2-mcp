@@ -1,5 +1,5 @@
 {
-  "name": "@writingmate/sora-2-mcp",
+  "name": "sora-2-mcp-server",
   "version": "1.0.0",
   "description": "Model Context Protocol (MCP) server for OpenAI Sora 2 video generation API with video merging and fade animation capabilities",
   "type": "module",

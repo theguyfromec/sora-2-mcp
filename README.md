@@ -1,6 +1,6 @@
 # Sora 2 MCP Server
 
-[![NPM Version](https://img.shields.io/npm/v/@writingmate/sora-2-mcp)](https://www.npmjs.com/package/@writingmate/sora-2-mcp)
+[![NPM Version](https://img.shields.io/npm/v/sora-2-mcp-server)](https://www.npmjs.com/package/sora-2-mcp-server)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 Model Context Protocol (MCP) server for OpenAI's Sora 2 video generation API. Generate professional AI videos, merge clips, and create fade animations directly from Claude Code or any MCP-compatible client.
@@ -24,13 +24,13 @@ Model Context Protocol (MCP) server for OpenAI's Sora 2 video generation API. Ge
 ## Installation
 
 ```bash
-npm install -g @writingmate/sora-2-mcp
+npm install -g sora-2-mcp-server
 ```
 
 Or use with npx (no installation required):
 
 ```bash
-npx @writingmate/sora-2-mcp
+npx sora-2-mcp-server
 ```
 
 ## Configuration
@@ -44,7 +44,7 @@ Add this server to your Claude Code MCP settings (`~/.config/claude-code/mcp_set
   "mcpServers": {
     "sora-2": {
       "command": "npx",
-      "args": ["-y", "@writingmate/sora-2-mcp"],
+      "args": ["-y", "sora-2-mcp-server"],
       "env": {
         "OPENAI_API_KEY": "your-openai-api-key-here"
       }
@@ -59,7 +59,7 @@ Or if installed globally:
 {
   "mcpServers": {
     "sora-2": {
-      "command": "sora-2-mcp",
+      "command": "sora-2-mcp-server",
       "env": {
         "OPENAI_API_KEY": "your-openai-api-key-here"
       }
